@@ -2,22 +2,25 @@
 Beulah, Caleb, Max
 
 **Purpose:**  
-Review feature progress and align on responsibilities
+Finalize Sprint 3 deliverables and prepare for demo
 
 ---
 
 ## Notes
-- Seller Home and Create Listing pages completed with backend integration
-- Listings persist to database and display dynamically
-- Pull request reviewed and merged into main
+- Application deployed and accessible via hosted URL
+- Integration tests stable and passing
+- Unit/regression testing in progress
+- RTM and documentation nearing completion
 
 ## Decisions
-- Split responsibilities based on availability
---Beulah/Caleb: Development and testing
---Max: Documentation and test planning
-- Implement two testing types (integration + unit/regression)
+- Prioritize Test Plan sections:
+--Section 2: Test levels
+--Section 3: Test cases
+--Section 5: Glossary
+- Require multiple test cases per user story (valid, invalid, edge cases)
 
 ## Actions
-- Continue backend feature development
-- Set up testing structure (integration and unit folders)
-- Begin Test Plan, RTM, and SRS updates
+- Complete Software Test Plan (Sections 2, 3, 5)
+- Finalize RTM with issue mapping and test results
+- Upload meeting minutes and documentation to repo
+- Prepare for demo and final submission
