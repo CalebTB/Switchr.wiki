@@ -2,22 +2,23 @@
 Beulah, Caleb, Max
 
 **Purpose:**  
-Review feature progress and align on responsibilities
+Review system functionality and testing progress
 
 ---
 
 ## Notes
-- Seller Home and Create Listing pages completed with backend integration
-- Listings persist to database and display dynamically
-- Pull request reviewed and merged into main
+- Shopping cart and checkout functionality implemented
+- Orders, order_items, and notifications tables added
+- Integration testing established (18/18 tests passing)
+- RTM framework created with all requirements populated
 
 ## Decisions
-- Split responsibilities based on availability
---Beulah/Caleb: Development and testing
---Max: Documentation and test planning
-- Implement two testing types (integration + unit/regression)
+- Testing approach:
+--Integration testing using pytest and API validation
+--Unit/regression testing for additional coverage
+- Organize tests into Integration_Testing and Unit_Testing folders
 
 ## Actions
-- Continue backend feature development
-- Set up testing structure (integration and unit folders)
-- Begin Test Plan, RTM, and SRS updates
+- Expand integration tests to cover checkout and purchase flows
+- Implement unit/regression tests
+- Continue Test Plan documentation and RTM updates
